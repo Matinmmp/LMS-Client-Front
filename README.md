@@ -104,9 +104,9 @@
 
 </div>
 
-```bash
+~~~bash
 # ۱. کلون کردن مخزن
-git clone [https://github.com/Matinmmp/LMS-Client-Front.git](https://github.com/Matinmmp/LMS-Client-Front.git)
+git clone https://github.com/Matinmmp/LMS-Client-Front.git
 cd LMS-Client-Front
 
 # ۲. نصب پکیج‌ها
@@ -114,3 +114,20 @@ npm install
 
 # ۳. اجرای پروژه در محیط توسعه
 npm run dev
+~~~
+
+<div dir="rtl">
+
+پروژه پس از اجرا روی آدرس `http://localhost:3000` در دسترس خواهد بود.
+
+---
+
+## 🧭 اکوسیستم کامل پروژه LMS
+
+| بخش | مخزن | تکنولوژی اصلی |
+| :--- | :--- | :--- |
+| **کلاینت کاربری (مخزن فعلی)** | [LMS-Client-Front](https://github.com/Matinmmp/LMS-Client-Front) | Next.js · TypeScript · React Query · Tailwind CSS |
+| **سرویس بک‌اند و API** | [LMS-Client-Server](https://github.com/Matinmmp/LMS-Client-Server) | Node.js · Express · TypeScript · MongoDB |
+| **پنل مدیریت (Admin)** | [LMS-Admin-Front](https://github.com/Matinmmp/LMS-Admin-Front) | React · Redux Toolkit · Tailwind CSS · DaisyUI |
+
+</div>
